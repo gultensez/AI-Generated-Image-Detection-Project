@@ -1,0 +1,24 @@
+# Veri ve özellikler (Hugging Face'ten yeniden üretilir)
+data/
+data_v2/
+data_crops/
+data_full/
+data_jpeg/
+features_v2/
+*.zip
+*.npy
+*.joblib
+
+# Gizli bilgiler
+.env
+*.token
+hf_token*
+
+# Python ve Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# İşletim sistemi
+.DS_Store
+Thumbs.db
